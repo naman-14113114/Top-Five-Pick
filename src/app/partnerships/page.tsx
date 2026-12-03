@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Partnership Enquiries", alternates: 
 
 export default function Page() { return <InformationPage {...{
   "title": "Partnership Enquiries",
-  "introduction": "Contact support@bestproductverdict.com to discuss a commercial enquiry.",
+  "introduction": "Contact support@topfivepick.com to discuss a commercial enquiry.",
   "sections": [
     {
       "title": "Disclosure",

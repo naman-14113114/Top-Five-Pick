@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { BrandMark } from "./BrandLogo";
 import { Search, BookOpen, CheckCircle2, ChevronDown, X, ShieldCheck, Eye } from "lucide-react";
 import { AFFILIATE_DISCLOSURE, EDITORIAL_METHOD } from "@/lib/site";
 export interface ProofTrustBarProps { categoryName?: string; updatedDate?: string; authorName?: string; showTitle?: boolean; }
-export function ProofTrustBar({ categoryName = "Products", updatedDate = "30 September 2026", authorName = "Best Product Verdict", showTitle = false }: ProofTrustBarProps) {
+export function ProofTrustBar({ categoryName = "Products", updatedDate = "30 September 2026", authorName = "Top Five Pick", showTitle = false }: ProofTrustBarProps) {
   const [activeModal, setActiveModal] = useState<"method" | "disclosure" | null>(null);
   useEffect(() => {
     if (!activeModal) return;
@@ -18,7 +19,7 @@ export function ProofTrustBar({ categoryName = "Products", updatedDate = "30 Sep
     <div className="w-full">
       {showTitle && <><div className="flag-updated-row"><span className="flag-emoji" role="img" aria-label="UK Flag">🇬🇧</span><span className="updated-date-pill">Updated: {updatedDate}</span></div><h1 className="title-main-desktop-copy"><span className="teal-vertical-line" /><span>Top 10 {categoryName} - Compared for UK Buyers</span></h1></>}
       <div className="cta-pointers-container-copy-4-copyauthor-top10">
-        <div className="white-copy-2-author"><div className="w-9 h-9 rounded-full border border-slate-200 bg-teal-50 text-teal-700 font-bold flex items-center justify-center shrink-0" aria-hidden="true">BP</div><div><span className="authorname">{authorName}</span><span className="author-role">Product comparison publisher</span></div></div>
+        <div className="white-copy-2-author"><BrandMark size={36} /><div><span className="authorname">{authorName}</span><span className="author-role">Product comparison publisher</span></div></div>
         <Link href="/about" className="audited-by-pill"><ShieldCheck className="w-4 h-4 text-emerald-600" /><span>About the publisher</span></Link>
       </div>
       <div className="cta-pointers-container-copy-4">

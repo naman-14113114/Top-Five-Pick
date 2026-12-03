@@ -12,7 +12,7 @@ interface BuyingGuideProps {
 
 export const BuyingGuide: React.FC<BuyingGuideProps> = ({
   guide,
-  authorName = "Best Product Verdict",
+  authorName = "Top Five Pick",
   authorRole = "Product comparison publisher",
 }) => {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);

@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Privacy Policy", alternates: { canon
 
 export default function Page() { return <InformationPage {...{
   "title": "Privacy Policy",
-  "introduction": "This policy applies to https://www.bestproductverdict.com, operated by Naman Kharbanda. Contact support@bestproductverdict.com about privacy.",
+  "introduction": "This policy applies to https://topfivepick.com, operated by Naman Kharbanda. Contact support@topfivepick.com about privacy.",
   "sections": [
     {
       "title": "Information you provide",

@@ -1,8 +1,8 @@
-# Best Product Verdict
+# Top Five Pick
 
-Production: https://www.bestproductverdict.com
+Production: https://topfivepick.com
 
-UK-focused product comparison guides built with Next.js, React, TypeScript and Tailwind. The publisher is operated by Naman Kharbanda; contact support@bestproductverdict.com.
+UK-focused product comparison guides built with Next.js, React, TypeScript and Tailwind. The publisher is operated by Naman Kharbanda; contact support@topfivepick.com.
 
 ## Content and commercial disclosure
 
@@ -37,4 +37,4 @@ The same check accepts the production origin. It examines all published pages, t
 
 Structured data describes the publisher, articles, breadcrumbs and ordered comparison lists. It does not publish unverified offers, stock or rating markup. Unknown pages return 404 instead of unrelated product redirects.
 
-GitHub main is connected to the existing Vercel production project. Verify the deployment status and rendered custom-domain content after each push. Website improvements do not guarantee Google or Microsoft advertising approval; advertiser verification, account history and campaign content require their own review.
+Production is deployed to Hostinger from a release archive. Verify the Hostinger build and the rendered pages on topfivepick.com after a deployment. Website improvements do not guarantee Google or Microsoft advertising approval; advertiser verification, account history and campaign content require their own review.

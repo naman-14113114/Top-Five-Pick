@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { InformationPage } from "@/components/InformationPage";
 
-export const metadata: Metadata = { title: "About Best Product Verdict", alternates: { canonical: "/about" } };
+export const metadata: Metadata = { title: "About Top Five Pick", alternates: { canonical: "/about" } };
 
 export default function Page() { return <InformationPage {...{
-  "title": "About Best Product Verdict",
-  "introduction": "Best Product Verdict is a UK-focused product comparison publisher operated by Naman Kharbanda.",
+  "title": "About Top Five Pick",
+  "introduction": "Top Five Pick is a UK-focused product comparison publisher operated by Naman Kharbanda.",
   "sections": [
     {
       "title": "What we publish",

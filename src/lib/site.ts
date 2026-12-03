@@ -1,5 +1,13 @@
-export const SITE_URL = "https://www.bestproductverdict.com";
-export const SUPPORT_EMAIL = "support@bestproductverdict.com";
+export const SITE_URL = "https://topfivepick.com";
+export const SITE_NAME = "Top Five Pick";
+export const BRAND_MARK = "/top-five-pick-mark.svg";
+export const BRAND_PREVIEW = {
+  url: "/top-five-pick-social.png",
+  width: 1200,
+  height: 630,
+  alt: SITE_NAME,
+};
+export const SUPPORT_EMAIL = "support@topfivepick.com";
 export const OPERATOR_NAME = "Naman Kharbanda";
 export const CONTENT_UPDATED = "30 September 2026";
 

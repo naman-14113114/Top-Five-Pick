@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Rubik } from "next/font/google";
 import "./globals.css";
+import { BRAND_MARK, BRAND_PREVIEW, SITE_NAME, SITE_URL } from "@/lib/site";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 
@@ -13,13 +14,16 @@ const rubik = Rubik({
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | Best Product Verdict UK",
-    default: "Best Product Verdict | Product Comparisons & Buying Guides UK",
+    template: "%s | Top Five Pick",
+    default: "Top Five Pick | Product Comparisons & Buying Guides UK",
   },
   description:
     "UK-focused product comparisons and buying guides for kitchen thermometers, water flossers and massage guns. Research methods and commercial relationships are disclosed.",
-  alternates: { canonical: "https://www.bestproductverdict.com" },
-  metadataBase: new URL("https://www.bestproductverdict.com"),
+  alternates: { canonical: SITE_URL },
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
+  openGraph: { siteName: SITE_NAME, locale: "en_GB", type: "website", images: [BRAND_PREVIEW] },
+  twitter: { card: "summary_large_image", images: [BRAND_PREVIEW] },
   robots: {
     index: true,
     follow: true,
@@ -31,7 +35,11 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
+      { url: BRAND_MARK, type: "image/svg+xml", sizes: "any" },
+    ],
+    apple: "/apple-touch-icon.png",
   },
 };
 

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BRAND_PREVIEW, SITE_NAME } from "@/lib/site";
 import Link from "next/link";
 import { waterFlossersData } from "@/data/waterFlossers";
 import { ProductCard } from "@/components/ProductCard";
@@ -20,12 +21,14 @@ export const metadata: Metadata = {
     title: waterFlossersData.metaTitle,
     description: waterFlossersData.metaDescription,
     url: waterFlossersData.canonicalUrl,
-    siteName: "Best Product Verdict UK",
+    siteName: SITE_NAME,
+    images: [BRAND_PREVIEW],
     locale: "en_GB",
     type: "article",
   },
   twitter: {
     card: "summary_large_image",
+    images: [BRAND_PREVIEW],
     title: waterFlossersData.metaTitle,
     description: waterFlossersData.metaDescription,
   },

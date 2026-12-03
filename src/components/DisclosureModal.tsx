@@ -64,13 +64,13 @@ export const DisclosureModal: React.FC<DisclosureModalProps> = ({ isOpen, onClos
           <div className="p-4 rounded-xl bg-blue-50/70 border border-blue-100 text-blue-900 flex items-start gap-3">
             <Info className="w-5 h-5 text-blue-600 shrink-0 mt-0.5" />
             <p className="font-medium text-xs md:text-sm">
-              Best Product Verdict is a product comparison publisher operated by Naman Kharbanda.
+              Top Five Pick is a product comparison publisher operated by Naman Kharbanda.
             </p>
           </div>
 
           <h3 className="text-base font-bold text-slate-900 pt-1">How This Website Is Funded</h3>
           <p>
-            The comparisons and buying guides published on Best Product Verdict are provided free of charge to all visitors. Some outbound links may earn us a commission. Commercial relationships may influence product inclusion and order.
+            The comparisons and buying guides published on Top Five Pick are provided free of charge to all visitors. Some outbound links may earn us a commission. Commercial relationships may influence product inclusion and order.
           </p>
 
           <h3 className="text-base font-bold text-slate-900 pt-1">Does This Affect Your Cost?</h3>

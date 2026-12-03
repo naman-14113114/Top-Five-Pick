@@ -6,7 +6,7 @@ import { NewsletterBox } from "@/components/NewsletterBox";
 import { Search } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Product Comparisons and Buying Guides",
+  title: { absolute: "Top Five Pick | Product Comparisons and Buying Guides" },
   description:
     "UK-focused desk-research comparisons with practical buying considerations, source information and disclosed commercial relationships.",
 };

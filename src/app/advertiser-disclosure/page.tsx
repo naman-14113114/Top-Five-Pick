@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Advertiser and Editorial Disclosure"
 
 export default function Page() { return <InformationPage {...{
   "title": "Advertiser and Editorial Disclosure",
-  "introduction": "Best Product Verdict is operated by Naman Kharbanda and publishes product comparisons.",
+  "introduction": "Top Five Pick is operated by Naman Kharbanda and publishes product comparisons.",
   "sections": [
     {
       "title": "Affiliate links and commercial influence",

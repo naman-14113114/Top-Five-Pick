@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: "Terms and Conditions", alternates: {
 
 export default function Page() { return <InformationPage {...{
   "title": "Terms and Conditions",
-  "introduction": "These terms describe the use of Best Product Verdict at https://www.bestproductverdict.com, operated by Naman Kharbanda.",
+  "introduction": "These terms describe the use of Top Five Pick at https://topfivepick.com, operated by Naman Kharbanda.",
   "sections": [
     {
       "title": "Comparison information",
@@ -13,7 +13,7 @@ export default function Page() { return <InformationPage {...{
     },
     {
       "title": "Retailer purchases",
-      "body": "Best Product Verdict does not sell the products, take payment or administer delivery, returns or warranties. Your purchase agreement is with the retailer you choose. Check their terms and the exact product listing before ordering."
+      "body": "Top Five Pick does not sell the products, take payment or administer delivery, returns or warranties. Your purchase agreement is with the retailer you choose. Check their terms and the exact product listing before ordering."
     },
     {
       "title": "Commercial disclosure",

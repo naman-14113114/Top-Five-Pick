@@ -2,7 +2,7 @@ import type { Top10PageData } from "@/lib/types";
 
 export const massageGunsData: Top10PageData = {
   "slug": "best-mini-massage-guns",
-  "canonicalUrl": "https://www.bestproductverdict.com/top-10/best-mini-massage-guns",
+  "canonicalUrl": "https://topfivepick.com/top-10/best-mini-massage-guns",
   "title": "10 Massage Guns Compared for UK Buyers: Compact and Full-Size Options (2026)",
   "metaTitle": "10 Massage Guns Compared for UK Buyers: Compact and Full-Size Options (2026)",
   "metaDescription": "Choose a massage gun by its format, handling, controls and actual kit contents. This guide includes compact, full-size and bundle alternatives so those di",
@@ -10,9 +10,9 @@ export const massageGunsData: Top10PageData = {
   "categorySlug": "mini-massage-guns",
   "updatedDate": "30 September 2026",
   "author": {
-    "name": "Best Product Verdict",
+    "name": "Top Five Pick",
     "role": "Product comparison publisher",
-    "bio": "Best Product Verdict publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
+    "bio": "Top Five Pick publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
   },
   "disclosureText": "Some outbound links may earn us a commission. Commercial relationships may influence inclusion and ordering. Retailers set the price, availability, delivery and return terms.",
   "products": [

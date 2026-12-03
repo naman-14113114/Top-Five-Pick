@@ -2,7 +2,7 @@ import type { Top10PageData } from "@/lib/types";
 
 export const meatThermometersData: Top10PageData = {
   "slug": "best-wireless-meat-thermometers",
-  "canonicalUrl": "https://www.bestproductverdict.com/top-10/best-wireless-meat-thermometers",
+  "canonicalUrl": "https://topfivepick.com/top-10/best-wireless-meat-thermometers",
   "title": "10 Wireless Meat Thermometer Options Compared for UK Buyers (2026)",
   "metaTitle": "10 Wireless Meat Thermometer Options Compared for UK Buyers (2026)",
   "metaDescription": "A wireless thermometer can mean a cable-free probe or a wired sensor with a wireless controller. Those formats are not interchangeable. This guide sets ou",
@@ -10,9 +10,9 @@ export const meatThermometersData: Top10PageData = {
   "categorySlug": "wireless-meat-thermometers",
   "updatedDate": "30 September 2026",
   "author": {
-    "name": "Best Product Verdict",
+    "name": "Top Five Pick",
     "role": "Product comparison publisher",
-    "bio": "Best Product Verdict publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
+    "bio": "Top Five Pick publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
   },
   "disclosureText": "Some outbound links may earn us a commission. Commercial relationships may influence inclusion and ordering. Retailers set the price, availability, delivery and return terms.",
   "products": [

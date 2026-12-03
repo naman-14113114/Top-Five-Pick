@@ -2,8 +2,9 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { BrandLogo } from "./BrandLogo";
 import { useRouter } from "next/navigation";
-import { Check, Search, Menu, X, ShieldCheck } from "lucide-react";
+import { Search, Menu, X, ShieldCheck } from "lucide-react";
 
 export const Header: React.FC = () => {
   const router = useRouter();
@@ -29,14 +30,7 @@ export const Header: React.FC = () => {
       <header className="header-cp">
         <div className="header-inner">
           {/* Logo on the left */}
-          <Link href="/" className="brand-logo-cp group">
-            <div className="brand-logo-circle">
-              <Check className="w-5 h-5 text-white stroke-[3]" />
-            </div>
-            <div className="brand-title-text">
-              Best Product <span className="brand-title-highlight">Verdict</span>
-            </div>
-          </Link>
+          <BrandLogo />
 
           {/* Search bar in the center (shared layout classes) */}
           <div className="hidden md:flex flex-1 max-w-sm mx-4">
@@ -204,7 +198,7 @@ export const Header: React.FC = () => {
               </button>
             </div>
             <p className="disclosure-card-text">
-              If you buy a product after clicking one of our links, we may earn a commission where an affiliate link is used. Best Product Verdict publishes desk-research comparisons with AI-assisted drafting. Commercial relationships may influence inclusion and order. Numbered positions are not test scores or customer ratings.
+              If you buy a product after clicking one of our links, we may earn a commission where an affiliate link is used. Top Five Pick publishes desk-research comparisons with AI-assisted drafting. Commercial relationships may influence inclusion and order. Numbered positions are not test scores or customer ratings.
             </p>
             <div className="flex items-center justify-between pt-2">
               <Link

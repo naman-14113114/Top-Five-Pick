@@ -2,7 +2,7 @@ import type { Top10PageData } from "@/lib/types";
 
 export const waterFlossersData: Top10PageData = {
   "slug": "best-cordless-water-flossers",
-  "canonicalUrl": "https://www.bestproductverdict.com/top-10/best-cordless-water-flossers",
+  "canonicalUrl": "https://topfivepick.com/top-10/best-cordless-water-flossers",
   "title": "10 Water Flossers Compared for UK Buyers (2026)",
   "metaTitle": "10 Water Flossers Compared for UK Buyers (2026)",
   "metaDescription": "Start with the format you will actually use: a handheld flosser for portability, a home station for a fixed bathroom setup, or a combined brush and flosse",
@@ -10,9 +10,9 @@ export const waterFlossersData: Top10PageData = {
   "categorySlug": "cordless-water-flossers",
   "updatedDate": "30 September 2026",
   "author": {
-    "name": "Best Product Verdict",
+    "name": "Top Five Pick",
     "role": "Product comparison publisher",
-    "bio": "Best Product Verdict publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
+    "bio": "Top Five Pick publishes UK-focused desk-research buying guides. The site is operated by Naman Kharbanda. AI-assisted tools are used to organise and draft content. The guide explains product formats, source information and practical purchase checks."
   },
   "disclosureText": "Some outbound links may earn us a commission. Commercial relationships may influence inclusion and ordering. Retailers set the price, availability, delivery and return terms.",
   "products": [

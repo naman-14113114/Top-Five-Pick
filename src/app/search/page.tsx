@@ -295,14 +295,14 @@ function SearchContent() {
             </div>
           </div>
 
-          {/* Item 4: Best Product Verdict */}
+          {/* Item 4: Top Five Pick */}
           <div className="space-y-1 pt-3 border-t border-slate-100">
             <div className="space-y-1">
               <Link
                 href="/"
                 className="text-base font-bold text-[#0087ee] hover:underline block"
               >
-                Best Product Verdict - Buying Guides
+                Top Five Pick - Buying Guides
               </Link>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                 Our buying guides explain practical differences and the questions to check with a seller before purchasing.

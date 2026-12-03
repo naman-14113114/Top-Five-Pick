@@ -2,7 +2,8 @@
 
 import React from "react";
 import Link from "next/link";
-import { Check, ArrowUp } from "lucide-react";
+import { BrandLogo } from "./BrandLogo";
+import { ArrowUp } from "lucide-react";
 
 export const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -33,21 +34,14 @@ export const Footer: React.FC = () => {
         <div className="footer-row">
           {/* Column 1: Info (Logo + Tagline + DMCA + Copyright) */}
           <div className="footer-info">
-            <Link href="/" className="brand-logo-cp group">
-              <div className="brand-logo-circle">
-                <Check className="w-4 h-4 text-white stroke-[3]" />
-              </div>
-              <div className="brand-title-text text-lg">
-                Best Product <span className="brand-title-highlight">Verdict</span>
-              </div>
-            </Link>
+            <BrandLogo />
 
             <p className="text-small-2">
               Breaking down the online shopping barrier to help you make the right purchasing decisions.
             </p>
 
             <div className="text-small-2 pt-1">
-              &copy; 2026 Best Product Verdict. All Rights Reserved.
+              &copy; 2026 Top Five Pick. All Rights Reserved.
             </div>
           </div>
 
@@ -144,7 +138,7 @@ export const Footer: React.FC = () => {
 
         {/* ASA/FTC Compliance subtext */}
         <div className="max-w-[1200px] mx-auto mt-8 pt-6 border-t border-slate-200/80 text-[11px] text-slate-400 text-center leading-relaxed">
-          Best Product Verdict is operated by Naman Kharbanda. Some links may earn a commission and commercial relationships may affect inclusion and order. Guides use desk research with AI-assisted drafting. Retailers set prices, stock, delivery and returns. Contact: support@bestproductverdict.com.
+          Top Five Pick is operated by Naman Kharbanda. Some links may earn a commission and commercial relationships may affect inclusion and order. Guides use desk research with AI-assisted drafting. Retailers set prices, stock, delivery and returns. Contact: support@topfivepick.com.
         </div>
       </div>
     </footer>

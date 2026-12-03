@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 import { InformationPage } from "@/components/InformationPage";
 
-export const metadata: Metadata = { title: "Contact Best Product Verdict", alternates: { canonical: "/contact" } };
+export const metadata: Metadata = { title: "Contact Top Five Pick", alternates: { canonical: "/contact" } };
 
 export default function Page() { return <InformationPage {...{
-  "title": "Contact Best Product Verdict",
-  "introduction": "Email support@bestproductverdict.com for editorial enquiries, corrections, privacy requests and partnership questions.",
+  "title": "Contact Top Five Pick",
+  "introduction": "Email support@topfivepick.com for editorial enquiries, corrections, privacy requests and partnership questions.",
   "sections": [
     {
       "title": "Send an enquiry",
@@ -13,11 +13,11 @@ export default function Page() { return <InformationPage {...{
     },
     {
       "title": "Questions about a purchase",
-      "body": "Best Product Verdict is a comparison publisher, not the seller. For payment, dispatch, returns or warranties, contact the retailer named on your order."
+      "body": "Top Five Pick is a comparison publisher, not the seller. For payment, dispatch, returns or warranties, contact the retailer named on your order."
     },
     {
       "title": "Publisher",
-      "body": "Best Product Verdict is operated by Naman Kharbanda. We do not promise a fixed response time."
+      "body": "Top Five Pick is operated by Naman Kharbanda. We do not promise a fixed response time."
     }
   ]
 }} />; }
